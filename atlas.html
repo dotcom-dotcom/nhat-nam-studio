@@ -54,7 +54,11 @@ a{color:var(--ac)}.big{padding:14px 24px;font-size:1.05rem}.hero{text-align:cent
 .tile{flex:1 1 200px;text-align:left;display:flex;flex-direction:column;gap:2px}.bt{padding-left:1.3em}.bt li{margin:.6em 0}.bt li::marker{color:var(--au);font-weight:700}
 .il use{fill:var(--ld);stroke:var(--bg);stroke-width:.3}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
-</style><link rel="manifest" href="./manifest.webmanifest"><meta name="theme-color" content="#1b354a"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link rel="apple-touch-icon" href="./icon-192.png"></head><body>
+</style><link rel="manifest" href="./manifest.webmanifest"><meta name="theme-color" content="#1b354a"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link rel="apple-touch-icon" href="./icon-192.png"><style>
+html.emb:root,html.emb:root[data-theme]{--bg:#0b1a2a;--sf:#10253a;--tx:#f3ead6;--mu:#b9c4cf;--ac:#2f6f9a;--au:#f2c45a;--bd:#4d5a52;--sea:#14304a;--ld:#3a566b;--hs:#8d7a43;color-scheme:dark}
+html.emb header,html.emb nav,html.emb #bnav,html.emb a[href="index.html"]{display:none!important}
+html.emb body,html.emb main{padding:0 6px!important;margin:0 auto!important;background:var(--bg)!important}
+</style></head><body>
 <header><h1 id="ti"></h1><button id="lg" onclick="S.l=S.l=='vi'?'en':'vi';save();render()" aria-label="Language"></button><button id="th" onclick="S.th=S.th=='dark'?'light':'dark';save();render()" aria-label="Theme">◐</button></header>
 <nav id="nav"></nav><main id="main"></main><nav id="bnav" aria-label="Menu"></nav><div id="more"></div>
 <script>var WM,jsVectorMap={addMap:function(n,d){WM=d}}</script>
@@ -472,4 +476,6 @@ if(WM)document.body.insertAdjacentHTML('beforeend','<svg id="sprite" width="0" h
 render();
 </script><script>if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(console.warn));}
 ;{const m=location.hash.match(/^#e=(\d+)$/);if(m&&E[+m[1]]){S.o=+m[1];go('lesson')}if(window.parent!==window){const b=document.querySelector('a[href="index.html"]');if(b)b.remove();else addEventListener('DOMContentLoaded',()=>document.querySelector('a[href="index.html"]')?.remove())}}
+
+;{const h=new URLSearchParams(location.hash.slice(1));if(h.has('embed')){document.documentElement.classList.add('emb');if(h.has('e')&&E[+h.get('e')]){S.o=+h.get('e');go('lesson')}else go('atlas')}}
 </script><a href="index.html" style="position:fixed;right:12px;top:calc(12px + env(safe-area-inset-top,0px));z-index:9999;background:#f2c45a;color:#10202e;padding:8px 14px;border-radius:999px;font:700 14px sans-serif;text-decoration:none">← History EAB</a></body></html>
