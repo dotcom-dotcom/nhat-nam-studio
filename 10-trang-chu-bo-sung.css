@@ -16,3 +16,13 @@ main>[data-off]:not(.gate){display:none!important}
 #cfind{width:100%;margin-bottom:10px}#letters,#names{display:flex;flex-wrap:wrap;gap:6px}#letters button{min-width:36px}
 #names{margin-top:10px;max-height:190px;overflow:auto}
 @media(max-width:760px){body{padding-left:0}#side{position:static;width:auto;flex-direction:row;overflow-x:auto;border:0}#side button{white-space:nowrap;font-size:14px;padding:10px}#pts{margin:0;white-space:nowrap}}
+
+/* v2.7.1: sửa hiển thị */
+.live{display:none!important} /* bộ đếm người xem là số ngẫu nhiên */
+[data-theme=light] .social-body>.social-card h3{color:#6e4a00!important;text-shadow:none!important}
+[data-theme=light] .social-body>.social-card p{color:#2b4356!important;text-shadow:none!important}
+.dock{align-items:center}
+.dock button{min-height:36px!important;height:36px}
+.dock .sw button{min-height:22px!important;height:22px}
+@media(max-width:700px){nav#side{height:auto!important;min-height:0!important}body{padding-bottom:76px}}
+@media(max-width:700px){body nav#side{padding-bottom:8px!important}}
