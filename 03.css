@@ -1,0 +1,5 @@
+
+section.gate{position:fixed!important;inset:0;z-index:2147483000;margin:0!important;border-radius:0!important;overflow:auto;background:var(--bg)!important;padding:24px 14px!important}
+section.gate #socialTabs{display:none!important}
+section.gate>*{max-width:900px;margin-left:auto!important;margin-right:auto!important}
+.cq{margin-top:12px}.cq .hub-select{max-width:100%}

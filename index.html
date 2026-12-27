@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HISTORY EAB 2.7.0 — HNH Studio Cityscape</title>
+<meta name="theme-color" content="#06111e"><meta name="description" content="HISTORY EAB — học tập, khám phá lịch sử và dòng thời gian các quốc gia.">
+<link rel="stylesheet" href="css/01-giao-dien-chinh.css">
+<script src="js/01-du-lieu-ban-do.js"></script>
+<script src="js/02-khoi-tao-giao-dien-sang-toi.js"></script><link rel="stylesheet" href="css/02-hoc-tap-va-cong-dong.css">
+\n
+<link rel="stylesheet" href="css/03-khung-cong-dong.css">
+\n
+<link rel="stylesheet" href="css/04-dang-nhap-va-man-tai.css">
+</head>
+<body class="eab-cinematic-boot">
+
+<div id="eabResourceLoader" class="eab-loader-hidden" role="status" aria-live="polite">
+ <div class="eab-loader-card">
+  <div class="eab-loader-kicker">THE CHRONICLES OF TIME</div>
+  <div class="eab-loader-title">HISTORY EAB</div>
+  <div class="eab-loader-sub">CỔNG THỜI GIAN · RESOURCE INITIALIZATION</div>
+  <div class="eab-loader-portal"><span>🌍</span></div>
+  <div class="eab-loader-meta"><strong id="eabLoaderLabel">INITIALIZING SYSTEM</strong><span class="eab-loader-percent" id="eabLoaderPercent">0%</span></div>
+  <div class="eab-loader-track"><div class="eab-loader-fill" id="eabLoaderFill"></div></div>
+  <div class="eab-loader-stage" id="eabLoaderStage">Đang chuẩn bị giao diện...</div>
+  <div class="eab-loader-steps">
+   <div class="eab-loader-step" data-step="0">◷ Khởi tạo hệ thống</div><div class="eab-loader-step" data-step="1">◷ Nạp dữ liệu lịch sử</div>
+   <div class="eab-loader-step" data-step="2">◷ Khởi tạo địa cầu</div><div class="eab-loader-step" data-step="3">◷ Kiểm tra giao diện</div>
+  </div>
+  <div class="eab-loader-actions"><button class="eab-loader-enter" id="eabLoaderEnter" hidden>VÀO HISTORY EAB →</button><button id="eabLoaderRetry" hidden>Thử tải lại</button></div>
+  <div class="eab-loader-note">Tiến trình phản ánh các bước khởi tạo trong trình duyệt. File HTML độc lập không hiển thị được tiến độ tải chính file trước khi trình duyệt mở nó.</div>
+ </div>
+</div>
+
+<link rel="stylesheet" href="css/05-man-chao-va-intro.css">
+<div id="hnhStudioIntro" aria-label="HNH Studio cinematic intro">
+ <div class="hnh-sky"></div><div class="hnh-sun"></div>
+ <div class="hnh-mountain back"></div><div class="hnh-mountain"></div>
+ <div class="hnh-city"></div><div class="hnh-road"></div><div class="hnh-haze"></div>
+ <div class="hnh-studio-lockup"><div class="hnh-studio-mark">HNH</div><div class="hnh-studio-sub">STUDIO</div><div class="hnh-studio-presents">PRESENTS</div></div>
+ <button class="hnh-studio-skip" id="hnhStudioSkip">SKIP INTRO →</button>
+</div>
+
+<div id="eabWelcome" aria-label="Màn hình chào HISTORY EAB">
+ <div class="eab-welcome-stars" aria-hidden="true"></div>
+ <div class="eab-welcome-shell">
+  <div class="eab-welcome-copy">
+   <div class="eab-welcome-kicker">THE CHRONICLES OF TIME</div>
+   <h1 class="eab-welcome-title">HISTORY EAB<span>GLOBAL HISTORY EXPERIENCE</span></h1>
+   <p class="eab-welcome-desc">Bước qua cánh cổng thời gian. Khám phá những nền văn minh, hành trình của các quốc gia và các dấu mốc đã định hình thế giới.</p>
+   <button class="eab-welcome-cta" id="eabWelcomeContinue">BẮT ĐẦU HÀNH TRÌNH <span aria-hidden="true">→</span></button>
+   <div class="eab-welcome-foot">EXPLORE · LEARN · DISCOVER</div>
+  </div>
+  <div class="eab-welcome-art" role="img" aria-label="Minh họa địa cầu lịch sử và bảng dữ liệu quốc gia">
+   <div class="eab-welcome-hud hud-a"><b>WORLD ATLAS</b>195+ COUNTRIES<br>ONE SHARED HISTORY</div>
+   <div class="eab-welcome-globe"><i class="eab-welcome-continent one"></i><i class="eab-welcome-continent two"></i><i class="eab-welcome-continent three"></i></div>
+   <div class="eab-welcome-hud hud-b"><b>TIME ARCHIVE</b>COUNTRY TIMELINES<br>HISTORY LEARNING HUB</div>
+   <div class="eab-welcome-hud hud-c">◉ SYSTEM ONLINE　/　TIME PORTAL</div>
+  </div>
+ </div>
+</div>
+
+<script src="js/03-man-hinh-tai.js" id="eab-resource-loader-engine"></script>
+
+<header><div class="brand">HISTORY EAB<small>GLOBAL HISTORY • COUNTRY TIMELINES · v2.7.0</small></div><div class="tagline">Khám phá mọi quốc gia qua không gian và thời gian</div><input id="countrySearch" class="search" list="countryOptions" placeholder="Tìm quốc gia..."><datalist id="countryOptions"></datalist><button id="themeBtn" class="themebtn" title="Đổi giao diện sáng/tối">🌙 Tối</button></header>
+<link rel="stylesheet" href="css/06-dang-nhap-bo-sung.css">
+<section id="outerAuth" aria-label="Đăng nhập HISTORY EAB">
+ <div class="eab-login-clouds" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+ <div class="eab-shooting-stars" aria-hidden="true"><i></i><i></i><i></i></div>
+ <div class="eab-auth-shell">
+  <div class="eab-auth-brand"><div class="eab-auth-emblem">🌍</div><div class="eab-auth-brand-title">HISTORY EAB</div><div class="eab-auth-brand-sub">LEARNING EDITION · CỔNG THỜI GIAN</div><p>Khám phá mọi quốc gia qua không gian và thời gian</p></div>
+  <div id="outerAuthContent"></div>
+ </div>
+</section>
+<main><div class="intro"><div><h1>Địa cầu lịch sử toàn cầu</h1><p>Chọn bất kỳ quốc gia nào trên quả cầu để xem hồ sơ và dòng thời gian riêng.</p></div><div class="status" id="loadStatus">Đang tải bản đồ (~100 KB)…</div></div>
+<div class="grid"><section class="panel"><div class="panelhead"><b>INTERACTIVE WORLD GLOBE</b><span id="countryCount">Tất cả quốc gia và vùng lãnh thổ trong bộ dữ liệu</span></div><div id="globeViz"><div class="globe-tools"><button id="resetView">Đặt lại góc nhìn</button><button id="autoRotate">Bật xoay</button><details class="globe-palette" id="globePalette"><summary>🎨 Chỉnh màu</summary>
+<label class="globe-color-row">Đại dương <input type="color" data-globe-color="ocean1" value="#164d70"></label>
+<label class="globe-color-row">Quốc gia <input type="color" data-globe-color="cap" value="#28627d"></label>
+<label class="globe-color-row">Đường biên <input type="color" data-globe-color="st" value="#bfddec"></label>
+<label class="globe-color-row">Di chuột <input type="color" data-globe-color="hov" value="#ffd36b"></label>
+<label class="globe-color-row">Đang chọn <input type="color" data-globe-color="sel" value="#e9a83d"></label>
+<button type="button" id="globeColorReset" style="grid-column:1/-1">Khôi phục màu mặc định</button></details></div><div class="globe-help">Kéo để xoay · Cuộn để phóng to · Nhấp vào một quốc gia để mở timeline</div></div></section>
+<aside class="panel" id="profile"><div class="country-head"><div class="eyebrow">COUNTRY PROFILE</div><h2>Chưa chọn quốc gia</h2><p>Chọn một quốc gia trên địa cầu hoặc tìm tên quốc gia ở thanh phía trên.</p></div><div class="facts"><div class="fact"><strong>~195</strong><small>Quốc gia trên thế giới*</small></div><div class="fact"><strong>01</strong><small>Timeline riêng / quốc gia</small></div></div><div class="timeline"><div class="timeline-title"><b>COUNTRY HISTORICAL TIMELINE</b><span>CHỌN QUỐC GIA</span></div><div class="empty">Mỗi quốc gia có một khu vực timeline riêng. Dữ liệu sự kiện chỉ hiển thị khi có nội dung được biên soạn; không tự suy đoán hoặc tạo mốc lịch sử.</div></div></aside></div>
+<div class="panel allcountries"><h3>CHỌN NHANH QUỐC GIA</h3><div class="chips" id="quickCountries"></div></div>
+<div class="notice">* Số lượng quốc gia tùy thuộc quy ước công nhận và phạm vi dữ liệu bản đồ. Bản đồ lấy hình học quốc gia từ bộ dữ liệu Natural Earth qua World Atlas (110m). Dữ liệu timeline bên dưới là nội dung mẫu chọn lọc, không phải hồ sơ đầy đủ cho mọi quốc gia. Với quốc gia chưa có sự kiện được biên soạn, hệ thống hiển thị trạng thái “đang cập nhật” thay vì tạo dữ liệu không có nguồn.</div>
+
+<section class="panel" id="learningHub" style="margin-top:16px;padding:16px">
+  <div class="panelhead" style="padding:0 0 12px;margin-bottom:14px">
+    <b>HISTORY LEARNING HUB</b><span>Học tập · Ôn luyện · Khám phá</span>
+  </div>
+  <nav class="hub-tabs" aria-label="Khu vực học tập">
+    <button class="hub-tab active" data-tab="lessons">📚 Bài học lớp 6–12</button>
+    <button class="hub-tab" data-tab="games">🎮 Mini game</button>
+    <button class="hub-tab" data-tab="library">🧭 Thư viện lịch sử</button>
+    <button class="hub-tab" data-tab="progress">🏆 Thành tích</button>
+  </nav>
+  <div id="hubContent"></div>
+</section>
+
+<link rel="stylesheet" href="css/07-khu-hoc-tap.css">
+
+<script src="js/04-bai-hoc-va-cau-hoi.js"></script>
+
+
+<link rel="stylesheet" href="css/08-cong-dong-bo-sung.css">
+<section class="social-wrap" id="knowledgeSocial">
+ <div class="eab-game-sky" aria-hidden="true">
+  <i class="cloud"></i><i class="cloud"></i><i class="cloud"></i><i class="cloud"></i>
+  <i class="star" style="left:8%;top:16%;animation-delay:.2s"></i><i class="star" style="left:18%;top:42%;animation-delay:1s"></i><i class="star" style="left:28%;top:12%;animation-delay:1.8s"></i><i class="star" style="left:42%;top:25%;animation-delay:.7s"></i><i class="star" style="left:56%;top:11%;animation-delay:1.4s"></i><i class="star" style="left:66%;top:37%;animation-delay:2.1s"></i><i class="star" style="left:81%;top:22%;animation-delay:.9s"></i><i class="star" style="left:92%;top:61%;animation-delay:1.7s"></i>
+  <i class="meteor"></i><i class="meteor"></i><i class="meteor"></i><i class="meteor"></i>
+ </div>
+ <div class="social-top"><div><h2>HISTORY EAB · CỔNG THỜI GIAN</h2><p>Mở tài khoản · Kết nối tri thức · Bước vào dòng chảy lịch sử</p></div><span class="social-warning">LƯU TRÊN TRÌNH DUYỆT + SAO LƯU JSON — chưa có máy chủ trực tuyến</span></div>
+ <nav class="social-tabs" id="socialTabs">
+  <button data-page="friends">🔎 Tìm bạn</button><button data-page="battle">🎮 Solo / Đấu nhóm</button><button class="active" data-page="rank">Bảng Rank</button>
+ </nav>
+ <div class="social-body" id="socialContent"></div>
+</section>
+<script src="js/05-tai-khoan-ban-be-dau-solo.js" id="atlas-social-module"></script>
+
+<footer>HISTORY EAB · LEARNING EDITION 2.7.0 · Tài khoản và xếp hạng chỉ có trên máy này · Học liệu cần đối chiếu với sách giáo khoa · OFFLINE INTERACTIVE GLOBE · Bản đồ địa cầu tương tác ngoại tuyến với ranh giới quốc gia nhúng sẵn. Học liệu tổng hợp và ngân hàng 200 câu hỏi riêng cho từng quốc gia · Chế độ địa cầu nhẹ: giảm hiệu ứng 3D, tắt tự xoay mặc định và tối ưu kết xuất để tải nhanh hơn.</footer>
+</main>
+<script src="js/06-dia-cau-va-moc-lich-su.js"></script><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&display=swap">
+<link rel="stylesheet" href="css/09-giao-dien-tong-the.css">
+<div class="mesh"><i></i><i></i><i></i></div><div class="noise"></div><div class="sp"></div>
+<script src="js/07-du-lieu-quoc-gia.js"></script>
+<script src="js/08-hieu-ung-va-hoc-tap.js"></script>
+
+<script src="js/09-tro-choi-bo-sung.js" id="qbank-plus"></script>
+
+<!-- Chế độ truy cập tự do: không yêu cầu đăng nhập để mở ứng dụng. -->
+
+
+<link rel="stylesheet" href="css/10-trang-chu-bo-sung.css">
+<script src="js/10-trang-chu.js"></script>
+<script src="js/11-ngan-hang-cau-hoi.js"></script>
+</body></html>

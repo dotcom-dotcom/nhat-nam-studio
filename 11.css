@@ -1,0 +1,128 @@
+
+/* Cinematic Time Portal motion: drifting clouds + occasional shooting stars */
+#outerAuth{overflow:hidden;isolation:isolate;display:none!important}
+#outerAuth::before{
+  content:"";position:absolute;inset:-12%;
+  z-index:0;pointer-events:none;
+  opacity:.34;
+  filter:blur(22px);
+  background:
+    radial-gradient(ellipse 30% 10% at 8% 30%,rgba(255,220,178,.24),transparent 70%),
+    radial-gradient(ellipse 34% 12% at 30% 66%,rgba(255,231,199,.18),transparent 70%),
+    radial-gradient(ellipse 38% 13% at 68% 42%,rgba(255,231,199,.22),transparent 70%),
+    radial-gradient(ellipse 30% 11% at 92% 70%,rgba(255,220,178,.18),transparent 70%);
+  animation:eabCloudDrift 32s ease-in-out infinite alternate;
+}
+#outerAuth::after{
+  content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:
+    radial-gradient(circle at 76% 57%,rgba(255,210,120,.13),transparent 19%),
+    linear-gradient(115deg,transparent 0 42%,rgba(255,220,165,.05) 50%,transparent 58%);
+  animation:eabSkyGlow 7s ease-in-out infinite alternate;
+}
+.eab-auth-shell,.eab-login-clouds,.eab-shooting-stars{position:relative;z-index:3}
+.eab-login-clouds{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden}
+.eab-login-clouds i{
+  position:absolute;display:block;border-radius:999px;
+  width:clamp(220px,30vw,520px);height:clamp(50px,7vw,110px);
+  background:radial-gradient(ellipse at center,rgba(255,239,211,.19),rgba(255,239,211,.07) 45%,transparent 72%);
+  filter:blur(13px);
+  opacity:.55;
+}
+.eab-login-clouds i:nth-child(1){left:-12%;top:23%;animation:eabCloud1 38s linear infinite}
+.eab-login-clouds i:nth-child(2){left:35%;top:62%;width:clamp(260px,36vw,600px);animation:eabCloud2 46s linear infinite}
+.eab-login-clouds i:nth-child(3){left:72%;top:34%;width:clamp(180px,25vw,420px);animation:eabCloud3 42s linear infinite}
+.eab-login-clouds i:nth-child(4){left:5%;top:78%;width:clamp(240px,34vw,560px);animation:eabCloud4 52s linear infinite}
+.eab-shooting-stars{position:absolute;inset:0;z-index:4;pointer-events:none;overflow:hidden}
+.eab-shooting-stars i{
+  position:absolute;width:130px;height:2px;border-radius:999px;
+  background:linear-gradient(90deg,transparent,rgba(255,247,214,.96),rgba(255,213,128,.7),transparent);
+  box-shadow:0 0 8px rgba(255,224,153,.8);
+  opacity:0;transform:rotate(-31deg);
+}
+.eab-shooting-stars i:nth-child(1){left:68%;top:16%;animation:eabMeteor 7s 1.2s ease-in infinite}
+.eab-shooting-stars i:nth-child(2){left:82%;top:28%;width:105px;animation:eabMeteor 9s 4.6s ease-in infinite}
+.eab-shooting-stars i:nth-child(3){left:47%;top:10%;width:90px;animation:eabMeteor 11s 7.8s ease-in infinite}
+@keyframes eabCloudDrift{from{transform:translate3d(-2%,0,0) scale(1.02)}to{transform:translate3d(2.5%,1%,0) scale(1.06)}}
+@keyframes eabSkyGlow{from{opacity:.45;transform:scale(1)}to{opacity:.9;transform:scale(1.04)}}
+@keyframes eabCloud1{from{transform:translateX(0)}to{transform:translateX(115vw)}}
+@keyframes eabCloud2{from{transform:translateX(0)}to{transform:translateX(-125vw)}}
+@keyframes eabCloud3{from{transform:translateX(0)}to{transform:translateX(-115vw)}}
+@keyframes eabCloud4{from{transform:translateX(0)}to{transform:translateX(120vw)}}
+@keyframes eabMeteor{
+  0%,72%{opacity:0;transform:translate3d(0,0,0) rotate(-31deg)}
+  76%{opacity:1}
+  86%{opacity:1}
+  100%{opacity:0;transform:translate3d(-260px,170px,0) rotate(-31deg)}
+}
+@media(prefers-reduced-motion:reduce){
+  #outerAuth::before,#outerAuth::after,.eab-login-clouds i,.eab-shooting-stars i{animation:none!important}
+}
+/* Cinematic login atmosphere */
+#outerAuth::before{content:"";position:absolute;inset:-12%;pointer-events:none;background:radial-gradient(ellipse at 25% 25%,rgba(255,224,157,.16),transparent 25%),radial-gradient(ellipse at 78% 70%,rgba(74,180,220,.13),transparent 30%);animation:eabLoginBreath 8s ease-in-out infinite alternate;z-index:0}
+#outerAuth .eab-auth-shell{z-index:6}
+#outerAuth .eab-login-clouds{z-index:3;opacity:.9}
+#outerAuth .eab-login-clouds i{filter:blur(18px);opacity:.7;background:radial-gradient(ellipse at center,rgba(255,245,220,.25),rgba(255,235,200,.09) 48%,transparent 74%)}
+#outerAuth .eab-shooting-stars{z-index:5}
+@keyframes eabLoginBreath{from{transform:scale(.98);opacity:.65}to{transform:scale(1.05);opacity:1}}
+
+/* Full in-game cinematic sky: clouds, stars and meteors */
+#knowledgeSocial{position:relative;overflow:hidden!important}
+#knowledgeSocial .eab-game-sky{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;opacity:1}
+#knowledgeSocial .eab-game-sky .cloud{position:absolute;width:420px;height:90px;border-radius:50%;filter:blur(18px);background:radial-gradient(ellipse at center,rgba(255,244,215,.15),rgba(255,244,215,.055) 45%,transparent 72%);will-change:transform}
+#knowledgeSocial .eab-game-sky .cloud:nth-child(1){top:10%;left:-25%;animation:eabGameCloud1 42s linear infinite}
+#knowledgeSocial .eab-game-sky .cloud:nth-child(2){top:34%;left:65%;width:520px;animation:eabGameCloud2 52s linear infinite}
+#knowledgeSocial .eab-game-sky .cloud:nth-child(3){top:68%;left:15%;width:600px;animation:eabGameCloud3 58s linear infinite}
+#knowledgeSocial .eab-game-sky .cloud:nth-child(4){top:82%;left:80%;width:360px;animation:eabGameCloud4 47s linear infinite}
+#knowledgeSocial .eab-game-sky .star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff5ce;box-shadow:0 0 7px 2px rgba(255,220,140,.5);animation:eabTwinkle 2.5s ease-in-out infinite alternate}
+#knowledgeSocial .eab-game-sky .meteor{position:absolute;width:170px;height:3px;border-radius:999px;background:linear-gradient(90deg,transparent,rgba(255,255,235,.98),rgba(255,210,120,.72),transparent);box-shadow:0 0 12px rgba(255,226,160,.85);opacity:0;transform:rotate(-31deg);animation:eabGameMeteor 8s ease-in infinite}
+#knowledgeSocial .eab-game-sky .meteor:nth-last-child(1){left:75%;top:13%;animation-delay:1s}
+#knowledgeSocial .eab-game-sky .meteor:nth-last-child(2){left:35%;top:26%;animation-delay:4s;width:120px}
+#knowledgeSocial .eab-game-sky .meteor:nth-last-child(3){left:88%;top:48%;animation-delay:6.5s;width:145px}
+#knowledgeSocial .eab-game-sky .meteor:nth-last-child(4){left:12%;top:18%;animation-delay:9s;width:110px}
+#knowledgeSocial .social-top,#knowledgeSocial .social-tabs,#knowledgeSocial .social-body{position:relative;z-index:2}
+@keyframes eabGameCloud1{from{transform:translateX(0)}to{transform:translateX(150vw)}}
+@keyframes eabGameCloud2{from{transform:translateX(0)}to{transform:translateX(-150vw)}}
+@keyframes eabGameCloud3{from{transform:translateX(0)}to{transform:translateX(130vw)}}
+@keyframes eabGameCloud4{from{transform:translateX(0)}to{transform:translateX(-140vw)}}
+@keyframes eabTwinkle{from{opacity:.15;transform:scale(.65)}to{opacity:1;transform:scale(1.7)}}
+@keyframes eabGameMeteor{0%,72%{opacity:0;transform:translate(0,0) rotate(-31deg)}76%{opacity:1}84%{opacity:1}100%{opacity:0;transform:translate(-360px,230px) rotate(-31deg)}}
+
+/* Premium +5 rating celebration */
+.eab-rating-reward{font-family:Georgia,serif;letter-spacing:.03em;animation:eabRatingReward 1.55s cubic-bezier(.18,.72,.2,1) forwards!important}
+.eab-rating-reward::before{content:"✦  ✦  ✦";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:.42em;letter-spacing:1.8em;color:#fff1b5;white-space:nowrap;animation:eabRewardSpark 1.2s ease-out forwards}
+.eab-rating-reward::after{inset:-22px -55px;background:radial-gradient(circle,rgba(255,218,120,.3),rgba(255,178,45,.08) 35%,transparent 70%);filter:blur(5px);animation:eabRewardGlow 1.2s ease-out forwards}
+@keyframes eabRewardSpark{0%{opacity:0;transform:translate(-50%,-50%) scale(.2)}25%{opacity:1;transform:translate(-50%,-50%) scale(1.1)}100%{opacity:0;transform:translate(-50%,-50%) scale(1.8)}}
+@keyframes eabRewardGlow{0%{transform:scale(.3);opacity:0}30%{transform:scale(1);opacity:1}100%{transform:scale(1.5);opacity:0}}
+@media(prefers-reduced-motion:reduce){#outerAuth::before,#knowledgeSocial .eab-game-sky *,.eab-rating-reward,.eab-rating-burst{animation:none!important}}
+/* Floating rating reward */
+.eab-rating-reward{
+  position:fixed;z-index:99999;pointer-events:none;
+  left:50%;top:50%;
+  transform:translate(-50%,0) scale(.65);
+  color:#ffe08a;font-weight:1000;font-size:clamp(28px,4vw,48px);
+  text-shadow:0 0 8px rgba(255,197,70,.85),0 0 22px rgba(255,165,40,.55);
+  opacity:0;
+  animation:eabRatingReward 1.15s cubic-bezier(.18,.72,.2,1) forwards;
+}
+.eab-rating-reward::after{
+  content:"";position:absolute;inset:-12px -24px;border-radius:999px;
+  background:radial-gradient(circle,rgba(255,211,111,.22),transparent 65%);
+  filter:blur(4px);z-index:-1;
+}
+@keyframes eabRatingReward{
+  0%{opacity:0;transform:translate(-50%,20px) scale(.55)}
+  18%{opacity:1;transform:translate(-50%,0) scale(1.12)}
+  45%{transform:translate(-50%,-12px) scale(1)}
+  100%{opacity:0;transform:translate(-50%,-86px) scale(.9)}
+}
+.eab-rating-burst{
+  position:fixed;left:50%;top:50%;z-index:99998;pointer-events:none;
+  width:8px;height:8px;border-radius:50%;
+  box-shadow:0 0 0 0 rgba(255,213,120,.75);
+  animation:eabRatingBurst .8s ease-out forwards;
+}
+@keyframes eabRatingBurst{
+  0%{opacity:1;transform:scale(.2);box-shadow:0 0 0 0 rgba(255,213,120,.7)}
+  100%{opacity:0;transform:scale(1.2);box-shadow:0 0 0 75px rgba(255,213,120,0)}
+}

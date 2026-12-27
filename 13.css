@@ -1,0 +1,11 @@
+
+/* Prevent the underlying game UI from flashing for even a single frame during cinematic onboarding. */
+body.eab-cinematic-boot > header,
+body.eab-cinematic-boot > main,
+body.eab-cinematic-boot > section:not(#outerAuth),
+body.eab-cinematic-boot > nav,
+body.eab-cinematic-boot > div:not(#hnhStudioIntro):not(#eabResourceLoader):not(#eabWelcome):not(#outerAuth) {
+  visibility:hidden !important;
+  pointer-events:none !important;
+}
+body.eab-cinematic-boot #outerAuth { visibility:visible; }

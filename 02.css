@@ -1,0 +1,11 @@
+
+.ls-bar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:12px}.ls-bar span{color:var(--muted);font-size:12px}
+#learningHub .lesson-sphere-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}
+#learningHub .lesson-sphere-stage{min-height:0;padding:14px;perspective:none}
+#lessonSphere{position:relative;width:100%;max-width:460px;aspect-ratio:1;touch-action:none;cursor:grab;user-select:none}
+#sphereCanvas{width:100%;height:100%;display:block}
+#lessonSphere .sphere-node{position:absolute;left:0;top:0;width:30px;height:30px;padding:0;transition:none;scale:none;color:#142334;font-weight:800;font-size:12px;background:#e8c577;border:2px solid #fff3cf;box-shadow:0 2px 8px #0007}
+#lessonSphere .sphere-node:hover,#lessonSphere .sphere-node.selected{background:#fff;border-color:#e0832a;box-shadow:0 0 0 4px #e0832a88}
+#lessonDetail .ls-card{margin:0}.ls-card h3{margin:6px 0 8px;font-size:17px}.ls-card ul{padding-left:18px}.ls-card details{margin:8px 0}.ls-card summary{cursor:pointer;color:var(--gold)}
+.ls-empty{padding:24px;border:1px dashed var(--line);border-radius:12px;color:var(--muted);text-align:center}
+@media(max-width:760px){#learningHub .lesson-sphere-layout{grid-template-columns:minmax(0,1fr)}#lessonSphere{margin:auto}}
