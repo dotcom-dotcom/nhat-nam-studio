@@ -1,5 +1,5 @@
 
-#outerAuth{position:fixed;inset:0;z-index:2147483647;display:flex;align-items:center;justify-content:center;overflow:auto;padding:24px 18px;background:linear-gradient(180deg,rgba(4,10,24,.18),rgba(4,10,24,.48)),url("../assets/image-d6eecc772379.webp") center/cover fixed no-repeat;}
+#outerAuth{position:fixed;inset:0;z-index:2147483647;display:flex;align-items:center;justify-content:center;overflow:auto;padding:24px 18px;background:linear-gradient(180deg,rgba(4,10,24,.18),rgba(4,10,24,.48)),url("image-d6eecc772379.webp") center/cover fixed no-repeat;}
 #outerAuth[hidden]{display:none!important}
 #outerAuth .eab-auth-shell{width:min(1180px,100%);min-height:min(760px,calc(100vh - 48px));display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,440px);align-items:center;gap:clamp(24px,6vw,90px);padding:clamp(12px,4vw,52px);position:relative;border:1px solid rgba(255,213,137,.55);border-radius:24px;background:linear-gradient(145deg,rgba(5,14,29,.55),rgba(9,18,34,.36));box-shadow:0 24px 90px rgba(0,0,0,.5);backdrop-filter:blur(5px) saturate(120%);-webkit-backdrop-filter:blur(5px) saturate(120%)}
 #outerAuth .eab-auth-brand{text-align:center;color:#fff2d2;text-shadow:0 3px 14px #111;max-width:580px;margin:auto}

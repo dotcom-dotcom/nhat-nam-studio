@@ -1,7 +1,7 @@
 
 #knowledgeSocial {
  min-height:calc(100vh - 30px)!important;display:flex!important;flex-direction:column!important;justify-content:center!important;
- background:linear-gradient(90deg,rgba(4,11,28,.12),rgba(4,11,28,.08)),url("../assets/image-d6eecc772379.webp") center 48%/cover fixed no-repeat!important;
+ background:linear-gradient(90deg,rgba(4,11,28,.12),rgba(4,11,28,.08)),url("image-d6eecc772379.webp") center 48%/cover fixed no-repeat!important;
  border:0!important;border-radius:0!important;box-shadow:none!important;
 }
 #knowledgeSocial:has(.eab-auth-stage) .social-top,#knowledgeSocial:has(.eab-auth-stage) .social-tabs{display:none!important}
@@ -47,7 +47,7 @@
 #outerAuth{
   background:
     linear-gradient(90deg,rgba(3,10,24,.30),rgba(3,10,24,.12) 45%,rgba(3,10,24,.28)),
-    url("../assets/image-077449b5c5c7.webp") center center / cover no-repeat !important;
+    url("image-077449b5c5c7.webp") center center / cover no-repeat !important;
   background-attachment:fixed !important;
 }
 #outerAuth .eab-auth-shell{

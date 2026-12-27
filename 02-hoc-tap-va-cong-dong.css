@@ -28,7 +28,7 @@ button:disabled{opacity:.55;cursor:not-allowed}
 /* Studio background replaced with user-uploaded cityscape artwork. */
 /* Ensure the full-screen login gate keeps the Time Portal artwork. */
 section.gate#knowledgeSocial{
-  background:linear-gradient(180deg,rgba(4,10,24,.34),rgba(4,10,24,.62)),url("../assets/image-d6eecc772379.webp") center 48%/cover no-repeat fixed!important;
+  background:linear-gradient(180deg,rgba(4,10,24,.34),rgba(4,10,24,.62)),url("image-d6eecc772379.webp") center 48%/cover no-repeat fixed!important;
   background-color:#06111e!important;
 }
 section.gate#knowledgeSocial .social-wrap,
@@ -42,7 +42,7 @@ body {
   min-height:100vh;
   background:
     linear-gradient(180deg,rgba(3,10,23,.48),rgba(3,10,23,.68)),
-    url("../assets/image-d6eecc772379.webp") center center / cover fixed no-repeat !important;
+    url("image-d6eecc772379.webp") center center / cover fixed no-repeat !important;
   background-color:#06111e !important;
 }
 header {
@@ -98,7 +98,7 @@ footer { color:#c2ced8; }
 [data-theme=light] body {
   background:
     linear-gradient(180deg,rgba(5,15,30,.42),rgba(5,15,30,.58)),
-    url("../assets/image-d6eecc772379.webp") center center / cover fixed no-repeat !important;
+    url("image-d6eecc772379.webp") center center / cover fixed no-repeat !important;
 }
 [data-theme=light] .panel,[data-theme=light] .hub-card,[data-theme=light] .lesson-body,
 [data-theme=light] .lesson-card,[data-theme=light] .social-card {
@@ -114,7 +114,7 @@ html, body { min-height:100%; }
 body {
   background:
     linear-gradient(180deg,rgba(3,9,22,.20),rgba(3,9,22,.34)),
-    url("../assets/image-d6eecc772379.webp") center 44% / cover fixed no-repeat !important;
+    url("image-d6eecc772379.webp") center 44% / cover fixed no-repeat !important;
   background-color:#06111e !important;
 }
 /* The account gate wrapper must not paint an opaque solid layer over the artwork. */
@@ -127,7 +127,7 @@ body {
   isolation:isolate;
   background:
     linear-gradient(180deg,rgba(3,10,24,.12),rgba(3,10,24,.28)),
-    url("../assets/image-d6eecc772379.webp") center 46% / cover fixed no-repeat !important;
+    url("image-d6eecc772379.webp") center 46% / cover fixed no-repeat !important;
   background-color:rgba(4,12,25,.12) !important;
   border:1px solid rgba(226,190,116,.42) !important;
   box-shadow:0 22px 70px rgba(0,0,0,.28) !important;
@@ -220,7 +220,7 @@ main .notice,
 [data-theme="light"] body {
   background:
     linear-gradient(180deg,rgba(3,9,22,.20),rgba(3,9,22,.34)),
-    url("../assets/image-d6eecc772379.webp") center 44% / cover fixed no-repeat !important;
+    url("image-d6eecc772379.webp") center 44% / cover fixed no-repeat !important;
 }
 [data-theme="light"] .gate #knowledgeSocial .social-card,
 [data-theme="light"] main .panel,

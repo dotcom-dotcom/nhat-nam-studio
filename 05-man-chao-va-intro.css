@@ -11,7 +11,7 @@
 
 #hnhStudioIntro{position:fixed;inset:0;z-index:2147483646;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#091522;color:#fff;opacity:0;visibility:hidden;transition:opacity .9s ease,visibility .9s ease;font-family:Inter,system-ui,Arial,sans-serif}
 #hnhStudioIntro.is-visible{opacity:1;visibility:visible}
-.hnh-sky{position:absolute;inset:0;background:url("../assets/image-d16bed49dffe.webp") center/cover no-repeat,#091522;transform:scale(1.04);animation:hnhCamera 18s ease-in-out infinite alternate;filter:saturate(1.12) contrast(1.04)}
+.hnh-sky{position:absolute;inset:0;background:url("image-d16bed49dffe.webp") center/cover no-repeat,#091522;transform:scale(1.04);animation:hnhCamera 18s ease-in-out infinite alternate;filter:saturate(1.12) contrast(1.04)}
 .hnh-sun{display:none;position:absolute;width:clamp(100px,15vw,210px);aspect-ratio:1;border-radius:50%;left:68%;top:17%;background:radial-gradient(circle,#fff5d5 0%,#f6d6a0 45%,#f0a96c00 72%);filter:blur(2px);opacity:.9}
 .hnh-mountain{display:none;position:absolute;left:-5%;width:110%;bottom:18%;height:53%;clip-path:polygon(0 72%,10% 48%,18% 64%,31% 13%,43% 57%,55% 25%,68% 63%,81% 20%,92% 58%,100% 40%,100% 100%,0 100%);background:linear-gradient(145deg,#667b82,#263d4a 65%,#172b37);filter:drop-shadow(0 -12px 25px #101e2c);}
 .hnh-mountain.back{bottom:24%;height:48%;opacity:.72;transform:scaleX(1.12);background:linear-gradient(145deg,#a0a8a0,#526b70 60%,#263e49)}
